@@ -1,4 +1,5 @@
-## Ryhmä 13: Aleksi Vuorela, Jani Kähkönen, Harri Vastamäki, Jesse Valjakka
+## Ryhmä 13
+Aleksi Vuorela, Jani Kähkönen, Harri Vastamäki, Jesse Valjakka
 
 | harjoitus | status |
 |:-----:|:---|
