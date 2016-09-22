@@ -1,3 +1,1 @@
-Welcome to the IIO123000-testing-course wiki!
-
-Kone: testaus-13.vm
+* [GT01](https://github.com/vuoale/IIO123000-testing-course/wiki/GT01)
