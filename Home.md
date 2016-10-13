@@ -9,4 +9,5 @@
 | harjoitus | status |
 |:-----:|:---|
 | [GT01](https://github.com/vuoale/IIO123000-testing-course/wiki/GT01) | Valmis :white_check_mark: |
+| [GT02](https://github.com/vuoale/IIO123000-testing-course/wiki/GT02) | Valmis :white_check_mark: |
 | [PT01](https://github.com/vuoale/IIO123000-testing-course/wiki/PT01) | Kesken :red_circle: |
