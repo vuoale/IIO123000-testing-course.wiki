@@ -30,3 +30,5 @@ Kirjaudutaan sisään
 Katsotaan ollaanko aloitussivulla
     Wait Until Page Contains    Your Profile
 ~~~~
+
+Scriptien ajo komento: `xvfb-run robot testi.txt`
