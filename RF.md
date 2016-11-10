@@ -6,7 +6,7 @@
 4. wget https://github.com/mozilla/geckodriver/releases/download/v0.11.1/geckodriver-v0.11.1-linux32.tar.gz
 5. tar -xvzf geckodriver-v0.11.1-linux32.tar.gz
 6. chmod +x geckodriver
-7. sudo apt-get xvfb
+7. sudo apt-get install xvfb
 8. sudo apt-get install firefox xvfb
 
 ## Kissa scripti
