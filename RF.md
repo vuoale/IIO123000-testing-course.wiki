@@ -12,7 +12,7 @@ Haetaan kissa
 Tarkistetaan onko sivulla kissan kuva
     Wait Until Page Contains    kotikissa
     Page Should Contain Image   Collage of Six Cats-01.jpg
-~~~~ ```
+~~~~
 
 ## Jenkins scripti
 
@@ -29,4 +29,4 @@ Kirjaudutaan sisään
     Submit Form
 Katsotaan ollaanko aloitussivulla
     Wait Until Page Contains    Your Profile
-~~~~ ```
+~~~~
